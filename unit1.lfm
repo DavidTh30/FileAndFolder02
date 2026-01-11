@@ -1,0 +1,177 @@
+object Form1: TForm1
+  Left = 411
+  Height = 472
+  Top = 225
+  Width = 847
+  Caption = 'FileAndFolder02'
+  ClientHeight = 472
+  ClientWidth = 847
+  Menu = MainMenu1
+  Position = poWorkAreaCenter
+  LCLVersion = '3.4.0.0'
+  Scaled = False
+  object Button1: TButton
+    Left = 8
+    Height = 34
+    Top = 24
+    Width = 265
+    Caption = 'Read entire TFileStream into a string'
+    TabOrder = 0
+    OnClick = Button1Click
+  end
+  object Button2: TButton
+    Left = 288
+    Height = 34
+    Top = 24
+    Width = 265
+    Caption = 'Create Binary file'
+    TabOrder = 1
+    OnClick = Button2Click
+  end
+  object Button3: TButton
+    Left = 288
+    Height = 34
+    Top = 69
+    Width = 265
+    Caption = 'Add character to the end of Binary file'
+    TabOrder = 2
+    OnClick = Button3Click
+  end
+  object Button4: TButton
+    Left = 288
+    Height = 34
+    Top = 117
+    Width = 265
+    Caption = 'Replace a character in  to the end of Binary file'
+    TabOrder = 3
+    OnClick = Button4Click
+  end
+  object Button5: TButton
+    Left = 288
+    Height = 34
+    Top = 164
+    Width = 265
+    Caption = 'Read file completely Binary file'
+    TabOrder = 4
+    OnClick = Button5Click
+  end
+  object Button6: TButton
+    Left = 568
+    Height = 34
+    Top = 24
+    Width = 265
+    Caption = 'Create Typed file'
+    TabOrder = 5
+    OnClick = Button6Click
+  end
+  object Button7: TButton
+    Left = 568
+    Height = 34
+    Top = 69
+    Width = 265
+    Caption = 'Write data record in to Typed file'
+    TabOrder = 6
+    OnClick = Button7Click
+  end
+  object Button8: TButton
+    Left = 568
+    Height = 34
+    Top = 117
+    Width = 265
+    Caption = 'Read data record of Typed file'
+    TabOrder = 7
+    OnClick = Button8Click
+  end
+  object Button9: TButton
+    Left = 568
+    Height = 34
+    Top = 164
+    Width = 265
+    Caption = 'Read file completely of Typed file'
+    TabOrder = 8
+    OnClick = Button9Click
+  end
+  object Button10: TButton
+    Left = 568
+    Height = 34
+    Top = 212
+    Width = 265
+    Caption = 'Position pointer on a data record'
+    TabOrder = 9
+    OnClick = Button10Click
+  end
+  object Button11: TButton
+    Left = 8
+    Height = 34
+    Top = 69
+    Width = 265
+    Caption = 'Read 8 bytes of TFileStream into a byte array'
+    TabOrder = 10
+    OnClick = Button11Click
+  end
+  object Button12: TButton
+    Left = 8
+    Height = 34
+    Top = 117
+    Width = 265
+    Caption = 'Write a string txt to the TFileStream'
+    TabOrder = 11
+    OnClick = Button12Click
+  end
+  object Button13: TButton
+    Left = 8
+    Height = 34
+    Top = 164
+    Width = 265
+    Caption = 'GetFileSize by THandle'
+    TabOrder = 12
+    OnClick = Button13Click
+  end
+  object Memo1: TMemo
+    Left = 24
+    Height = 191
+    Top = 264
+    Width = 416
+    ScrollBars = ssAutoBoth
+    TabOrder = 13
+    WordWrap = False
+  end
+  object Button14: TButton
+    Left = 448
+    Height = 34
+    Top = 272
+    Width = 265
+    Caption = 'TStream direct buffer'
+    TabOrder = 14
+    OnClick = Button14Click
+  end
+  object Button15: TButton
+    Left = 448
+    Height = 34
+    Top = 312
+    Width = 265
+    Caption = 'RunExternalAppInMemo'
+    TabOrder = 15
+    OnClick = Button15Click
+  end
+  object Button16: TButton
+    Left = 448
+    Height = 34
+    Top = 352
+    Width = 265
+    Caption = 'GetCommandOutput'
+    TabOrder = 16
+    OnClick = Button16Click
+  end
+  object MainMenu1: TMainMenu
+    Left = 104
+    Top = 193
+    object MenuFolder: TMenuItem
+      Caption = 'Folder'
+      object MenuOpenFolder: TMenuItem
+        Caption = 'OpenFolder'
+        OnClick = MenuOpenFolderClick
+      end
+    end
+  end
+end
